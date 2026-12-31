@@ -146,7 +146,7 @@ def main():
                     column,
                     data,
                 )
-    
+
     print("\n--- Script finished successfully. ---")
 
 if __name__ == "__main__":

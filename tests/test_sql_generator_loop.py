@@ -27,7 +27,7 @@ def test_generator_prompt_dataplex_disabled(monkeypatch, sql_generator_loop_modu
     importlib.reload(sql_generator_loop_module)
     loop = sql_generator_loop_module.create_sql_generator_loop()
     generator = loop.sub_agents[0]
-    
+
     # Assert that the core instructions are present
     assert "Read the `schema` from the session state" in generator.instruction
     assert "Read `guidance` from session state" in generator.instruction

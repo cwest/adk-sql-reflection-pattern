@@ -2,7 +2,7 @@
 
 ### Test Case 1: Business Rule Application
 - **User Query:** "What was the total cost of refunds last quarter?"
-- **Gold Standard SQL:** 
+- **Gold Standard SQL:**
   ```sql
   SELECT
     SUM(t.refund_amount + 15.00) AS total_refund_cost

@@ -55,7 +55,7 @@ async def test_term_extractor(mock_autoflow_class):
         session_service=session_service,
         run_config=RunConfig()
     )
-    
+
     output = ""
     async for event in term_extractor.run_async(context):
         if event.is_final_response():
@@ -103,7 +103,7 @@ async def test_dataplex_searcher(mock_autoflow_class):
         session_service=session_service,
         run_config=RunConfig()
     )
-    
+
     async for event in dataplex_searcher.run_async(context):
         if event.actions.state_delta:
             context.session.state.update(event.actions.state_delta)
