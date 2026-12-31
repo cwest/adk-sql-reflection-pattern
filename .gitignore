@@ -1,3 +1,4 @@
+# repo:managed
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -165,3 +166,18 @@ terraform.tfstate.backup
 crash.log
 *.tfvars
 
+
+
+# Added by 'repo fix'
+# Project-intrinsic ignores only. Editor, OS, AI-tool, and worktree ignores
+# belong in the global gitignore (dot_gitignore-global, wired as
+# core.excludesfile) so scaffolded repos stay tool-agnostic and
+# open-source-clean.
+# Common build artifacts
+node_modules/
+.venv/
+*.pyc
+coverage/
+# Secrets
+.env.*
+!.env.example
